@@ -1,80 +1,80 @@
 {
  "v": 1,
- "generated_at": "2026-11-27T16:40:17Z",
+ "generated_at": "2026-12-04T16:40:18Z",
  "source_url": "https://www.regie-energie.qc.ca/storage/app/media/consommateurs/informations-pratiques/prix-petrole/publications/Publications-hebdomadaires/Bulletin/bulletin.pdf",
  "week": {
-  "start": "2026-11-16",
-  "end": "2026-11-23",
-  "published_at": "2026-11-27"
+  "start": "2026-11-23",
+  "end": "2026-11-30",
+  "published_at": "2026-12-04"
  },
  "fuels": {
   "regular": {
    "regions": {
     "Bas-Saint-Laurent": {
-     "prev_mean": 172.1,
-     "mean": 164.5,
-     "delta": -7.6,
-     "margin": 15.3
+     "prev_mean": 164.5,
+     "mean": 158.6,
+     "delta": -5.8,
+     "margin": 10.5
     },
     "Saguenay–Lac-Saint-Jean": {
-     "prev_mean": 154.8,
-     "mean": 145.3,
-     "delta": -9.5,
-     "margin": 0.5
+     "prev_mean": 145.3,
+     "mean": 143.0,
+     "delta": -2.3,
+     "margin": -1.1
     },
     "Capitale-Nationale": {
-     "prev_mean": 169.3,
-     "mean": 158.0,
-     "delta": -11.3,
-     "margin": 8.4
+     "prev_mean": 158.0,
+     "mean": 155.2,
+     "delta": -2.8,
+     "margin": 6.3
     },
     "Mauricie": {
-     "prev_mean": 167.2,
-     "mean": 156.2,
-     "delta": -11.1,
-     "margin": 6.8
+     "prev_mean": 156.2,
+     "mean": 154.4,
+     "delta": -1.8,
+     "margin": 5.6
     },
     "Estrie": {
-     "prev_mean": 167.1,
-     "mean": 157.3,
-     "delta": -9.8,
-     "margin": 7.7
+     "prev_mean": 157.3,
+     "mean": 154.6,
+     "delta": -2.7,
+     "margin": 5.6
     },
     "Montréal": {
-     "prev_mean": 165.0,
-     "mean": 162.0,
-     "delta": -2.9,
-     "margin": 9.6
+     "prev_mean": 162.0,
+     "mean": 164.1,
+     "delta": 2.0,
+     "margin": 11.6
     },
     "Outaouais": {
-     "prev_mean": 150.2,
-     "mean": 145.2,
-     "delta": -5.0,
-     "margin": -0.2
+     "prev_mean": 145.2,
+     "mean": 143.7,
+     "delta": -1.5,
+     "margin": -1.2
     },
     "Abitibi-Témiscamingue": {
-     "prev_mean": 176.0,
-     "mean": 165.5,
-     "delta": -10.6,
-     "margin": 15.5
+     "prev_mean": 165.5,
+     "mean": 164.4,
+     "delta": -1.1,
+     "margin": 14.8
     },
     "Côte-Nord": {
-     "prev_mean": 178.4,
-     "mean": 172.0,
-     "delta": -6.5,
-     "margin": 20.6
+     "prev_mean": 172.0,
+     "mean": 168.6,
+     "delta": -3.4,
+     "margin": 18.0
     },
     "Nord-du-Québec": {
-     "prev_mean": 186.7,
+     "prev_mean": 182.3,
      "mean": 182.3,
-     "delta": -4.4,
-     "margin": 26.8,
+     "delta": 0.0,
+     "margin": 27.1,
      "sub": {
       "Jamésie": {
-       "prev_mean": 186.7,
+       "prev_mean": 182.3,
        "mean": 182.3,
-       "delta": -4.4,
-       "margin": 26.8
+       "delta": 0.0,
+       "margin": 27.1
       },
       "Nunavik": {
        "prev_mean": null,
@@ -85,122 +85,122 @@
      }
     },
     "Gaspésie–Iles-de-la-Madeleine": {
-     "prev_mean": 174.2,
-     "mean": 167.4,
-     "delta": -6.7,
-     "margin": 17.9
+     "prev_mean": 167.4,
+     "mean": 164.6,
+     "delta": -2.8,
+     "margin": 15.8
     },
     "Chaudière-Appalaches": {
-     "prev_mean": 170.4,
-     "mean": 160.0,
-     "delta": -10.4,
-     "margin": 9.9
+     "prev_mean": 160.0,
+     "mean": 154.4,
+     "delta": -5.5,
+     "margin": 5.4
     },
     "Laval": {
-     "prev_mean": 164.6,
-     "mean": 161.3,
-     "delta": -3.3,
-     "margin": 8.8
+     "prev_mean": 161.3,
+     "mean": 163.6,
+     "delta": 2.2,
+     "margin": 11.1
     },
     "Lanaudière": {
-     "prev_mean": 161.9,
-     "mean": 154.7,
-     "delta": -7.2,
-     "margin": 4.9
+     "prev_mean": 154.7,
+     "mean": 155.6,
+     "delta": 0.8,
+     "margin": 5.9
     },
     "Laurentides": {
-     "prev_mean": 162.0,
-     "mean": 154.7,
-     "delta": -7.2,
-     "margin": 4.6
-    },
-    "Montérégie": {
-     "prev_mean": 160.1,
-     "mean": 154.8,
-     "delta": -5.3,
+     "prev_mean": 154.7,
+     "mean": 154.9,
+     "delta": 0.1,
      "margin": 5.0
     },
+    "Montérégie": {
+     "prev_mean": 154.8,
+     "mean": 155.6,
+     "delta": 0.7,
+     "margin": 6.0
+    },
     "Centre-du-Québec": {
-     "prev_mean": 161.8,
-     "mean": 153.4,
-     "delta": -8.4,
-     "margin": 4.0
+     "prev_mean": 153.4,
+     "mean": 152.7,
+     "delta": -0.7,
+     "margin": 3.7
     }
    },
    "quebec": {
-    "prev_mean": 164.8,
-    "mean": 157.4,
-    "delta": -7.4,
-    "margin": 7.7
+    "prev_mean": 157.4,
+    "mean": 156.2,
+    "delta": -1.2,
+    "margin": 7.0
    }
   },
   "super": {
    "regions": {
     "Bas-Saint-Laurent": {
-     "prev_mean": 197.3,
-     "mean": 189.9,
-     "delta": -7.4,
-     "margin": 18.5
+     "prev_mean": 189.9,
+     "mean": 184.1,
+     "delta": -5.8,
+     "margin": 14.7
     },
     "Saguenay–Lac-Saint-Jean": {
-     "prev_mean": 180.1,
-     "mean": 170.7,
-     "delta": -9.4,
-     "margin": 3.7
+     "prev_mean": 170.7,
+     "mean": 168.5,
+     "delta": -2.2,
+     "margin": 3.0
     },
     "Capitale-Nationale": {
-     "prev_mean": 195.3,
-     "mean": 184.2,
-     "delta": -11.2,
-     "margin": 12.2
+     "prev_mean": 184.2,
+     "mean": 181.3,
+     "delta": -2.8,
+     "margin": 11.0
     },
     "Mauricie": {
-     "prev_mean": 193.2,
-     "mean": 182.2,
-     "delta": -11.0,
-     "margin": 10.5
+     "prev_mean": 182.2,
+     "mean": 180.4,
+     "delta": -1.8,
+     "margin": 10.2
     },
     "Estrie": {
-     "prev_mean": 193.5,
-     "mean": 183.7,
-     "delta": -9.8,
-     "margin": 11.7
+     "prev_mean": 183.7,
+     "mean": 181.0,
+     "delta": -2.7,
+     "margin": 10.6
     },
     "Montréal": {
-     "prev_mean": 192.2,
-     "mean": 189.3,
-     "delta": -2.9,
-     "margin": 14.3
+     "prev_mean": 189.3,
+     "mean": 191.3,
+     "delta": 2.0,
+     "margin": 17.3
     },
     "Outaouais": {
-     "prev_mean": 177.5,
-     "mean": 172.4,
-     "delta": -5.0,
-     "margin": 4.6
+     "prev_mean": 172.4,
+     "mean": 170.8,
+     "delta": -1.6,
+     "margin": 4.4
     },
     "Abitibi-Témiscamingue": {
-     "prev_mean": 202.7,
-     "mean": 192.2,
-     "delta": -10.5,
-     "margin": 19.8
+     "prev_mean": 192.2,
+     "mean": 190.9,
+     "delta": -1.3,
+     "margin": 19.9
     },
     "Côte-Nord": {
-     "prev_mean": 202.7,
-     "mean": 196.0,
-     "delta": -6.7,
-     "margin": 22.7
+     "prev_mean": 196.0,
+     "mean": 192.8,
+     "delta": -3.2,
+     "margin": 21.0
     },
     "Nord-du-Québec": {
-     "prev_mean": 198.7,
-     "mean": 193.3,
-     "delta": -5.4,
-     "margin": 17.5,
+     "prev_mean": 193.3,
+     "mean": 193.0,
+     "delta": -0.3,
+     "margin": 18.4,
      "sub": {
       "Jamésie": {
-       "prev_mean": 198.7,
-       "mean": 193.3,
-       "delta": -5.4,
-       "margin": 17.5
+       "prev_mean": 193.3,
+       "mean": 193.0,
+       "delta": -0.3,
+       "margin": 18.4
       },
       "Nunavik": {
        "prev_mean": 260.3,
@@ -211,122 +211,122 @@
      }
     },
     "Gaspésie–Iles-de-la-Madeleine": {
-     "prev_mean": 200.1,
-     "mean": 193.2,
-     "delta": -6.9,
-     "margin": 21.4
+     "prev_mean": 193.2,
+     "mean": 190.3,
+     "delta": -2.9,
+     "margin": 20.1
     },
     "Chaudière-Appalaches": {
-     "prev_mean": 196.3,
-     "mean": 186.0,
-     "delta": -10.3,
-     "margin": 13.6
+     "prev_mean": 186.0,
+     "mean": 180.5,
+     "delta": -5.5,
+     "margin": 10.1
     },
     "Laval": {
-     "prev_mean": 191.2,
-     "mean": 187.9,
-     "delta": -3.3,
-     "margin": 13.1
+     "prev_mean": 187.9,
+     "mean": 190.2,
+     "delta": 2.3,
+     "margin": 16.2
     },
     "Lanaudière": {
-     "prev_mean": 187.9,
-     "mean": 180.9,
-     "delta": -7.0,
-     "margin": 8.8
+     "prev_mean": 180.9,
+     "mean": 181.7,
+     "delta": 0.8,
+     "margin": 10.7
     },
     "Laurentides": {
-     "prev_mean": 188.2,
-     "mean": 181.1,
-     "delta": -7.1,
-     "margin": 8.6
+     "prev_mean": 181.1,
+     "mean": 181.2,
+     "delta": 0.1,
+     "margin": 9.9
     },
     "Montérégie": {
-     "prev_mean": 186.8,
-     "mean": 181.5,
-     "delta": -5.3,
-     "margin": 9.4
+     "prev_mean": 181.5,
+     "mean": 182.3,
+     "delta": 0.7,
+     "margin": 11.2
     },
     "Centre-du-Québec": {
-     "prev_mean": 187.6,
-     "mean": 179.3,
-     "delta": -8.4,
-     "margin": 7.7
+     "prev_mean": 179.3,
+     "mean": 178.6,
+     "delta": -0.7,
+     "margin": 8.2
     }
    },
    "quebec": {
-    "prev_mean": 191.0,
-    "mean": 183.4,
-    "delta": -7.5,
-    "margin": 11.5
+    "prev_mean": 183.4,
+    "mean": 182.2,
+    "delta": -1.3,
+    "margin": 11.6
    }
   },
   "diesel": {
    "regions": {
     "Bas-Saint-Laurent": {
-     "prev_mean": 275.3,
-     "mean": 263.6,
-     "delta": -11.7,
-     "margin": 12.6
+     "prev_mean": 263.6,
+     "mean": 257.4,
+     "delta": -6.2,
+     "margin": 19.1
     },
     "Saguenay–Lac-Saint-Jean": {
-     "prev_mean": 271.8,
-     "mean": 262.5,
-     "delta": -9.3,
-     "margin": 13.1
+     "prev_mean": 262.5,
+     "mean": 256.0,
+     "delta": -6.6,
+     "margin": 19.3
     },
     "Capitale-Nationale": {
-     "prev_mean": 274.0,
-     "mean": 262.4,
-     "delta": -11.6,
-     "margin": 10.7
+     "prev_mean": 262.4,
+     "mean": 256.7,
+     "delta": -5.7,
+     "margin": 17.6
     },
     "Mauricie": {
-     "prev_mean": 274.6,
-     "mean": 262.7,
-     "delta": -11.8,
-     "margin": 10.7
+     "prev_mean": 262.7,
+     "mean": 256.6,
+     "delta": -6.1,
+     "margin": 17.4
     },
     "Estrie": {
-     "prev_mean": 274.0,
-     "mean": 262.8,
-     "delta": -11.2,
-     "margin": 10.5
+     "prev_mean": 262.8,
+     "mean": 256.4,
+     "delta": -6.4,
+     "margin": 16.8
     },
     "Montréal": {
-     "prev_mean": 269.0,
-     "mean": 256.8,
-     "delta": -12.2,
-     "margin": 6.5
+     "prev_mean": 256.8,
+     "mean": 252.3,
+     "delta": -4.5,
+     "margin": 14.5
     },
     "Outaouais": {
-     "prev_mean": 270.4,
-     "mean": 258.0,
-     "delta": -12.4,
-     "margin": 7.1
+     "prev_mean": 258.0,
+     "mean": 253.3,
+     "delta": -4.7,
+     "margin": 14.9
     },
     "Abitibi-Témiscamingue": {
-     "prev_mean": 277.7,
-     "mean": 267.0,
-     "delta": -10.7,
-     "margin": 13.6
+     "prev_mean": 267.0,
+     "mean": 261.2,
+     "delta": -5.8,
+     "margin": 20.4
     },
     "Côte-Nord": {
-     "prev_mean": 277.0,
-     "mean": 266.7,
-     "delta": -10.3,
-     "margin": 12.9
+     "prev_mean": 266.7,
+     "mean": 261.7,
+     "delta": -5.0,
+     "margin": 20.5
     },
     "Nord-du-Québec": {
-     "prev_mean": 284.3,
-     "mean": 278.3,
-     "delta": -6.0,
-     "margin": 20.9,
+     "prev_mean": 278.3,
+     "mean": 275.3,
+     "delta": -3.0,
+     "margin": 30.1,
      "sub": {
       "Jamésie": {
-       "prev_mean": 284.3,
-       "mean": 278.3,
-       "delta": -6.0,
-       "margin": 20.9
+       "prev_mean": 278.3,
+       "mean": 275.3,
+       "delta": -3.0,
+       "margin": 30.1
       },
       "Nunavik": {
        "prev_mean": 336.2,
@@ -337,64 +337,57 @@
      }
     },
     "Gaspésie–Iles-de-la-Madeleine": {
-     "prev_mean": 278.4,
-     "mean": 268.8,
-     "delta": -9.6,
-     "margin": 17.7
+     "prev_mean": 268.8,
+     "mean": 261.1,
+     "delta": -7.8,
+     "margin": 22.8
     },
     "Chaudière-Appalaches": {
-     "prev_mean": 274.2,
-     "mean": 261.9,
-     "delta": -12.3,
-     "margin": 10.1
+     "prev_mean": 261.9,
+     "mean": 256.1,
+     "delta": -5.8,
+     "margin": 16.9
     },
     "Laval": {
-     "prev_mean": 268.4,
-     "mean": 255.4,
-     "delta": -13.0,
-     "margin": 5.2
+     "prev_mean": 255.4,
+     "mean": 251.1,
+     "delta": -4.3,
+     "margin": 13.4
     },
     "Lanaudière": {
-     "prev_mean": 270.7,
-     "mean": 257.0,
-     "delta": -13.7,
-     "margin": 6.4
+     "prev_mean": 257.0,
+     "mean": 251.4,
+     "delta": -5.6,
+     "margin": 13.4
     },
     "Laurentides": {
-     "prev_mean": 270.1,
-     "mean": 258.1,
-     "delta": -12.0,
-     "margin": 7.5
+     "prev_mean": 258.1,
+     "mean": 252.8,
+     "delta": -5.4,
+     "margin": 14.7
     },
     "Montérégie": {
-     "prev_mean": 271.3,
-     "mean": 259.8,
-     "delta": -11.5,
-     "margin": 8.6
+     "prev_mean": 259.8,
+     "mean": 254.2,
+     "delta": -5.6,
+     "margin": 15.7
     },
     "Centre-du-Québec": {
-     "prev_mean": 270.9,
-     "mean": 259.7,
-     "delta": -11.2,
-     "margin": 8.0
+     "prev_mean": 259.7,
+     "mean": 254.0,
+     "delta": -5.7,
+     "margin": 14.9
     }
    },
    "quebec": {
-    "prev_mean": 272.5,
-    "mean": 260.8,
-    "delta": -11.6,
-    "margin": 9.7
+    "prev_mean": 260.8,
+    "mean": 255.2,
+    "delta": -5.7,
+    "margin": 16.7
    }
   }
  },
  "rack": [
-  {
-   "week": "2026-11-02",
-   "regular": 120.3,
-   "super": 138.8,
-   "diesel": 207.4,
-   "mazout": 191.2
-  },
   {
    "week": "2026-11-09",
    "regular": 116.2,
@@ -415,11 +408,18 @@
    "super": 126.4,
    "diesel": 184.2,
    "mazout": 168.5
+  },
+  {
+   "week": "2026-11-30",
+   "regular": 115.5,
+   "super": 133.5,
+   "diesel": 190.4,
+   "mazout": 173.4
   }
  ],
  "source": {
-  "etag": "\"4b9622538c7edd1:0\"",
-  "last_modified": "Fri, 27 Nov 2026 16:28:24 GMT",
-  "fetched_at": "2026-11-27T16:40:17Z"
+  "etag": "\"bac3206db84dd1:0\"",
+  "last_modified": "Fri, 04 Dec 2026 16:20:50 GMT",
+  "fetched_at": "2026-12-04T16:40:18Z"
  }
 }
