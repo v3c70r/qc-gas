@@ -1,1 +1,1 @@
-{"v":1,"last_fetch_at":"2026-12-04T05:54:11Z","fetches":3202,"last_reason":"slot 05:50 due (4 min ago)","event":"schedule"}
+{"v":1,"last_fetch_at":"2026-12-04T06:05:11Z","fetches":3203,"last_reason":"event \"repository_dispatch\" (not budget-counted): slot 06:00 [explore] due (5 min ago)","event":"repository_dispatch"}
