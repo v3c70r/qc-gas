@@ -44,7 +44,7 @@ jobs:
   update-data:
     uses: ./.github/workflows/update-data.yml
 
-  build-and-deploy:
+  build:
     needs: update-data
     # Skip the Pages build/deploy when the gate decided this run must not poll
     # upstream (nothing changed), so we do not redeploy an identical snapshot.
@@ -100,5 +100,38 @@ jobs:
         with:
           path: './dist'
 
+  deploy:
+    needs: [update-data, build]
+    if: needs.update-data.outputs.due == 'true'
+    environment:
+      name: github-pages
+    runs-on: ubuntu-latest
+    steps:
+      # Upload and deploy run in separate jobs so GitHub has time to index the
+      # github-pages artifact before deploy-pages looks it up. Running them
+      # consecutively in one job intermittently fails (actions/deploy-pages#451).
       - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # Temporary workaround for the same artifact-metadata race: retry with
+      # backoff instead of failing the run at the first empty lookup.
+      - name: Wait 15s for Pages artifact metadata
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+
+      - name: Retry deploy to GitHub Pages (1)
+        id: deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait 45s for Pages artifact metadata
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 45
+
+      - name: Retry deploy to GitHub Pages (2)
+        id: deployment_retry_2
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry_1.outcome == 'failure'
         uses: actions/deploy-pages@v4
