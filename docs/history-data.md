@@ -135,7 +135,7 @@ compact line.
 
 ### Why the site still shows the newest snapshot
 
-- The Pages build (`static.yml` → `build-and-deploy`) only runs when the gate
+- The Pages build/deploy (`static.yml` → `build` and `deploy`) only runs when the gate
   said `due=true` (`needs.update-data.outputs.due == 'true'`), i.e. exactly when
   a fresh snapshot was produced. `update-data.yml` uploads it with
   `actions/upload-artifact` and the build restores it into `data/` before
